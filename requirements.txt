@@ -1,0 +1,25 @@
+# Business Card Reader System Requirements
+
+# LLM Providers
+anthropic>=0.18.0
+google-generativeai>=0.3.0
+
+# Google APIs
+google-auth>=2.16.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.80.0
+
+# Data Processing
+pandas>=2.0.0
+
+# String Matching
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.20.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+python-dateutil>=2.8.2
+requests>=2.31.0

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir examples)",
+      "Bash(dir:*)",
+      "Read(//c/ExpenseAutomation/**)",
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(timeout 15 python src/main.py)",
+      "Bash(timeout:*)",
+      "Bash(nssm:*)",
+      "Bash(winget:*)",
+      "Bash(where python)",
+      "WebFetch(domain:mailchimp.com)",
+      "Bash(mkdir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

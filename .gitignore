@@ -1,0 +1,12 @@
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+gmail_credentials.json
+gmail_token.json
+config/service-account.json
+service.log
+service_errors.log
+card_reader.log
+src/__pycache__/
